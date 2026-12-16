@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller build output (releases ship the exe as a release asset)
+build/
+dist/
+
+# Runtime artefacts
+*.part
+.ffbatch
